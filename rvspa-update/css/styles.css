@@ -1,0 +1,23 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#faf8f4;color:#2e2d33;font:18px/1.75 Charter,'Iowan Old Style',Georgia,serif}
+h1,h2,h3,h4{font-weight:600;line-height:1.25;color:#26284a;margin:0 0 .6em}h1{font-size:clamp(2rem,4vw,2.7rem)}h2{font-size:1.5rem}h3{font-size:1.15rem}
+a{color:#8f2338;text-underline-offset:3px}img{max-width:100%;height:auto}:focus-visible{outline:2px solid #8f2338;outline-offset:3px}
+.container{width:min(100% - 2.5rem,920px);margin:auto}.reading{max-width:680px}.reading h2{margin-top:1.8em}
+.skip-link,.sr-only{position:absolute;left:-9999px}.skip-link:focus{left:8px;top:8px;background:#fff;z-index:9}
+.site-header{border-bottom:1px solid #e6e1d8}.header-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px 0}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:#26284a}.brand-flag-wrap{width:48px}.brand-text{display:flex;flex-direction:column}.brand-name{display:none}
+.primary-nav ul{display:flex;flex-wrap:wrap;gap:18px;list-style:none;margin:0;padding:0}.primary-nav a{text-decoration:none;color:#55535c;font-size:.92rem}.primary-nav a[aria-current]{color:#8f2338;border-bottom:2px solid}
+.nav-toggle{display:none}.hero,.page-banner,.section,.section-navy,.banner-cta{padding:48px 0}.section,.section-navy{border-top:1px solid #e6e1d8}
+.hero-grid,.split-2,.split-equal,.org-layout{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.hero-grid{align-items:center}.hero-flag-frame img{border-radius:6px;display:block}
+.hero-slogan{color:#8f2338}.btn-row{display:flex;flex-wrap:wrap;gap:10px}
+.btn,.filter-btn{font:inherit;font-size:.92rem;padding:8px 18px;border:1px solid #cbc4b8;border-radius:6px;background:transparent;color:#26284a;text-decoration:none;cursor:pointer}
+.btn-primary,.filter-btn.is-active{background:#34365e;border-color:#34365e;color:#fff}.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.card-grid-3,.pillars-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}.pillar-num,.principle-num{color:#9a958c;font-size:.9rem}
+.principle-band{padding:20px 0}.mini-spine{columns:2}
+.org-spine{list-style:none;padding:0;margin:0}.org-node{width:100%;display:flex;justify-content:space-between;font:inherit;text-align:left;background:none;border:0;border-bottom:1px solid #e6e1d8;padding:12px;cursor:pointer;color:inherit}.org-node.is-selected{background:#efebe3}.org-node-meta{display:none}.org-rank{margin-right:12px;color:#9a958c}
+.org-detail-panel,.modal-box{background:#fff;border:1px solid #e6e1d8;border-radius:8px;padding:26px}
+.form-group label{display:block;font-size:.9rem}.form-group{margin-bottom:14px}.form-control{width:100%;font:inherit;padding:8px;border:1px solid #cbc4b8;border-radius:6px;background:#fff}
+.email-display{overflow-wrap:anywhere;margin:12px 0}
+.modal-backdrop{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:20px}.modal-box{max-width:680px;max-height:85vh;overflow:auto}
+.site-footer{border-top:1px solid #e6e1d8;padding:36px 0;font-size:.9rem;color:#66636c}.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;overflow-wrap:anywhere}.footer-brand img{width:60px}.footer-links{list-style:none;padding:0}
+@media(max-width:760px){.hero-grid,.split-2,.split-equal,.org-layout{grid-template-columns:1fr}.nav-toggle{display:block;font:inherit;background:none;border:1px solid #cbc4b8;border-radius:6px;padding:4px 12px}.primary-nav{display:none;width:100%}.primary-nav.is-open{display:block}.primary-nav ul{flex-direction:column;gap:8px}}
